@@ -71,6 +71,7 @@
   - [Spring Proxying и AOP](spring/05-spring-proxying.html)
   - [Реактивное программирование](spring/06-reactive-programming.html)
   - [Spring Security](spring/07-spring-security.html)
+  - [Spring MVC: путь HTTP-запроса](spring/08-spring-mvc.html)
 
 → [Короткая навигация](03-spring.html) · [Подробное оглавление](spring/README.html)
 

@@ -48,6 +48,7 @@ permalink: /
      - [Проксирование бинов в Spring](java/spring/05-spring-proxying.html)
      - [Реактивное программирование в Java](java/spring/06-reactive-programming.html)
      - [Spring Security](java/spring/07-spring-security.html)
+     - [Spring MVC: путь HTTP-запроса](java/spring/08-spring-mvc.html)
 
 1. **[Базы данных](базы%20данных/README.html)**
    - [Реляционная модель и нормализация](базы%20данных/01-реляционная-модель-и-нормализация.html)

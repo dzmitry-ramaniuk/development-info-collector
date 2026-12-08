@@ -76,6 +76,10 @@
    - RBAC, method security, CSRF, CORS и secure headers
    - Refresh-токены, ротация ключей, logout и revocation
 
+8. [Spring MVC: путь HTTP-запроса](08-spring-mvc.html)
+   - Фильтры и DispatcherServlet
+   - Валидация DTO, ответы ProblemDetail и тесты MockMvc
+
 ## 🎯 Как использовать
 
 ### Для начинающих
