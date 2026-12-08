@@ -50,7 +50,7 @@ Apache ActiveMQ — это популярный брокер сообщений 
 - **Персистентность**: KahaDB/JDBC у Classic, journal у Artemis; LevelDB удалена из Classic начиная с 5.17
 - **Расширяемость**: Плагины, interceptors, custom destinations
 
-Основная глава использует закреплённый учебный baseline Classic 6.1.5 с `jakarta.jms`; Artemis и legacy `javax.jms` отделены явно. Практика [acknowledgement](examples/acknowledgement/pom.xml) запускается через `mvn test` с JDK 17+: rollback/redelivery, commit и DLQ проверяются на embedded broker без production-сервисов.
+Основная глава использует закреплённый учебный baseline Classic 6.1.5 с `jakarta.jms`; Artemis и legacy `javax.jms` отделены явно. Практика [acknowledgement](examples/acknowledgement/pom.xml) использует embedded-брокер Classic 6.2.6 и запускается через `mvn test` с JDK 17+: rollback/redelivery, commit и DLQ проверяются на embedded broker без production-сервисов.
 
 ### Основные сценарии использования
 
