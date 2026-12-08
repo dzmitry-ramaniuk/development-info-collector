@@ -87,6 +87,9 @@
    - Тесты контроля доступа
    - OWASP API Security Top 10 — 2023 и обработка секретов
 
+11. [Миграция интеграционного теста Redis на Spring Boot 4](11-test-stack-migration.html)
+   - Один RedisIT на JUnit 5/6 и Testcontainers 1/2, две сборки Maven с Docker
+
 ## 🧭 Рекомендуемые маршруты по разделу
 
 Для практики используйте [Maven baseline](../examples/testing/pom.xml): `mvn -f examples/testing/pom.xml test` проверяет Mockito и Avro compatibility без Docker; `mvn -f examples/testing/pom.xml -Pcontainers verify` дополнительно запускает RedisIT. В [Spring Security-примере](../examples/spring-security/pom.xml) проверяется полный Bearer authentication pipeline.

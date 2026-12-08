@@ -5,6 +5,7 @@
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <spring-boot.version>3.5.8</spring-boot.version>
     <junit.version>5.12.2</junit.version>
     <mockito.version>5.17.0</mockito.version>
     <testcontainers.version>1.21.3</testcontainers.version>
@@ -12,8 +13,12 @@
   <dependencyManagement><dependencies>
     <dependency><groupId>org.junit</groupId><artifactId>junit-bom</artifactId><version>${junit.version}</version><type>pom</type><scope>import</scope></dependency>
     <dependency><groupId>org.testcontainers</groupId><artifactId>testcontainers-bom</artifactId><version>${testcontainers.version}</version><type>pom</type><scope>import</scope></dependency>
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-dependencies</artifactId><version>${spring-boot.version}</version><type>pom</type><scope>import</scope></dependency>
   </dependencies></dependencyManagement>
   <dependencies>
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-data-redis</artifactId><scope>test</scope></dependency>
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-test</artifactId><scope>test</scope></dependency>
+    <dependency><groupId>org.springframework</groupId><artifactId>spring-test</artifactId><scope>test</scope></dependency>
     <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><scope>test</scope></dependency>
     <dependency><groupId>org.mockito</groupId><artifactId>mockito-junit-jupiter</artifactId><version>${mockito.version}</version><scope>test</scope></dependency>
     <dependency><groupId>org.apache.avro</groupId><artifactId>avro</artifactId><version>1.12.0</version><scope>test</scope></dependency>
@@ -30,7 +35,7 @@
   </plugins></build>
   <profiles><profile><id>containers</id><build><plugins>
     <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-failsafe-plugin</artifactId><version>3.5.3</version>
-      <configuration><argLine>-javaagent:${org.mockito:mockito-core:jar}</argLine></configuration>
+      <configuration><failIfNoTests>true</failIfNoTests><argLine>-javaagent:${org.mockito:mockito-core:jar}</argLine></configuration>
       <executions><execution><goals><goal>integration-test</goal><goal>verify</goal></goals></execution></executions>
     </plugin>
   </plugins></build></profile></profiles>

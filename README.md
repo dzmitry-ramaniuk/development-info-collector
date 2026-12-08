@@ -97,6 +97,7 @@ permalink: /
    - [API- и E2E-тестирование](тестирование/08-api-e2e-testing.html)
    - [Нагрузочное и performance-тестирование](тестирование/09-performance-testing.html)
    - [Security testing](тестирование/10-security-testing.html)
+   - [Миграция интеграционного теста Redis на Spring Boot 4](тестирование/11-test-stack-migration.html)
 
 1. **[Docker](docker/README.html)**
    - [Основы контейнеров](docker/01-основы-контейнеров.html)
