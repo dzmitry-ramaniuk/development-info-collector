@@ -68,8 +68,10 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-      - name: Интеграционная проверка настоящего Redis
+      - name: RedisIT на Spring Boot 3.5, JUnit 5 и Testcontainers 1
         run: mvn -B --no-transfer-progress -f examples/testing/pom.xml -Pcontainers verify
+      - name: RedisIT на Spring Boot 4, JUnit 6 и Testcontainers 2
+        run: mvn -B --no-transfer-progress -f examples/testing/boot4/pom.xml verify
       - name: Ограничения и триггеры PostgreSQL
         run: |
           docker run --detach --rm --name learning-pg -e POSTGRES_PASSWORD=local-demo postgres:18.6
