@@ -71,6 +71,7 @@ permalink: /
      - [Redis: интеграция с Java и Spring](базы%20данных/redis/04-java-и-spring.html)
 
 1. **[Очереди сообщений и потоковая обработка данных](очереди/README.html)**
+   - [RabbitMQ: публикация заказа, подтверждения и повторная доставка](очереди/01-rabbitmq-заказы.html)
    - **[Apache ActiveMQ](очереди/activemq/README.html)**
      - [Основы и архитектура Apache ActiveMQ](очереди/activemq/01-основы-и-архитектура.html)
    - **[Apache Kafka](очереди/кафка/README.html)**
