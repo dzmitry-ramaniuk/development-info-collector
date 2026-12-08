@@ -24,6 +24,7 @@
 - [Проксирование бинов](spring/05-spring-proxying.html) — JDK Dynamic Proxy, CGLIB, механизмы AOP и работа с прокси.
 - [Реактивное программирование](spring/06-reactive-programming.html) — Reactive Streams, Project Reactor, RxJava, Spring WebFlux и WebClient.
 - [Spring Security](spring/07-spring-security.html) — `SecurityFilterChain`, аутентификация, OAuth 2.0/OIDC, JWT и многоуровневая авторизация.
+- [Spring MVC](spring/08-spring-mvc.html) — путь HTTP-запроса, валидация тела, обработка ошибок и тесты MockMvc.
 
 ## Как использовать материалы
 1. Начните с раздела по Spring Core, чтобы понять базовые строительные блоки фреймворка.
